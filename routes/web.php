@@ -159,3 +159,11 @@ Route::get('/buku/create', [BukuController::class, 'create'])
 
 Route::post('/buku', [BukuController::class, 'store'])
     ->name('buku.store');
+
+Route::get('/jurusan/{id}/edit', [JurusanController::class, 'edit'])
+    ->whereNumber('id')
+    ->name('jurusan.edit');
+
+Route::put('/jurusan/{id}', [JurusanController::class, 'update'])
+    ->whereNumber('id')
+    ->name('jurusan.update');
