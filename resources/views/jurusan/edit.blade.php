@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -25,7 +25,7 @@
                         size="40">
 
                     @error('kode')
-                        <br>{{ $message }}
+                        <br><span style="color:red">{{ $message }}</span>
                     @enderror
                 </td>
             </tr>
@@ -38,7 +38,7 @@
                         size="40">
 
                     @error('nama')
-                        <br>{{ $message }}
+                        <br><span style="color:red">{{ $message }}</span>
                     @enderror
                 </td>
             </tr>
@@ -54,7 +54,7 @@
                     </select>
 
                     @error('jenjang')
-                        <br>{{ $message }}
+                        <br><span style="color:red">{{ $message }}</span>
                     @enderror
                 </td>
             </tr>
@@ -69,7 +69,7 @@
                     </select>
 
                     @error('akreditasi')
-                        <br>{{ $message }}
+                        <br><span style="color:red">{{ $message }}</span>
                     @enderror
                 </td>
             </tr>
@@ -80,7 +80,7 @@
                     <textarea name="keterangan" rows="4" cols="38">{{ old('keterangan', $jurusan->keterangan) }}</textarea>
 
                     @error('keterangan')
-                        <br>{{ $message }}
+                        <br><span style="color:red">{{ $message }}</span>
                     @enderror
                 </td>
             </tr>
