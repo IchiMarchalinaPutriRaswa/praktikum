@@ -14,6 +14,8 @@ use App\Http\Controllers\MatakuliahController;
 
 use App\Http\Controllers\BukuController;
 
+use App\Http\Controllers\PeminjamanController;
+
 Route::get('/', function () {
     return view('welcome');
 });
@@ -167,3 +169,18 @@ Route::get('/jurusan/{id}/edit', [JurusanController::class, 'edit'])
 Route::put('/jurusan/{id}', [JurusanController::class, 'update'])
     ->whereNumber('id')
     ->name('jurusan.update');
+
+Route::get('/join/inner', [PeminjamanController::class, 'inner'])
+    ->name('join.inner');
+
+Route::get('/join/left', [PeminjamanController::class, 'left'])
+    ->name('join.left');
+
+Route::get('/join/relasi', [PeminjamanController::class, 'relasi'])
+    ->name('join.relasi');
+
+Route::get('/join/aktif', [PeminjamanController::class, 'aktif'])
+    ->name('join.aktif');
+
+Route::get('/join/jumlah', [PeminjamanController::class, 'jumlah'])
+    ->name('join.jumlah');
